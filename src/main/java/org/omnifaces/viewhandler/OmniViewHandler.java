@@ -299,7 +299,7 @@ public class OmniViewHandler extends ViewHandlerWrapper {
      * {@link UIViewRoot} is instantiated.
      */
     private UIViewRoot createViewForViewStateRemoval(FacesContext context, String viewId) {
-    	UIViewRoot viewRoot = super.createView(context, viewId);
+    	UIViewRoot viewRoot = super.createView(context, viewId + ".xhtml");
 
         if (viewRoot == null) {
         	ViewDeclarationLanguage vdl = context.getApplication().getViewHandler().getViewDeclarationLanguage(context, viewId);
